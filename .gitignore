@@ -1,0 +1,5 @@
+*.exe
+*.out
+*.o
+block_average
+output.txt
